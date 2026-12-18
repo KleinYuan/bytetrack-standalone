@@ -1,3 +1,6 @@
+# Copyright (c) 2021 Yifu Zhang
+# SPDX-License-Identifier: MIT
+
 # vim: expandtab:ts=4:sw=4
 import numpy as np
 import scipy.linalg

@@ -1,3 +1,6 @@
+# Copyright (c) 2023 Kaiwen Yuan
+# SPDX-License-Identifier: MIT
+
 from src.byte_tracker import BYTETracker
 import numpy as np
 

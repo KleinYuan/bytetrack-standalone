@@ -1,3 +1,6 @@
+# Copyright (c) 2021 Yifu Zhang
+# SPDX-License-Identifier: MIT
+
 import numpy as np
 from collections import OrderedDict
 
