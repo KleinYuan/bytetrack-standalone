@@ -1,3 +1,7 @@
+# Copyright (c) 2021 Yifu Zhang
+# Copyright (c) 2023 Kaiwen Yuan
+# SPDX-License-Identifier: MIT
+
 import numpy as np
 from src.kalman_filter import KalmanFilter
 from src import matching
